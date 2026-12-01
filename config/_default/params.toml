@@ -19,7 +19,7 @@ SortBy              = "default"
 
 [sidebar]
     # emoji    = "🍥"
-    subtitle = ""
+    subtitle = "PhD student, Technion"
     avatar   = "img/profile4.jpg"
 
 [article]
@@ -46,7 +46,7 @@ SortBy              = "default"
 
 [colorScheme]
     toggle  = false
-    default = "auto"
+    default = "light"
 
 ## Comments
 [comments]
