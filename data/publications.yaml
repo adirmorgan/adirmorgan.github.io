@@ -17,7 +17,7 @@
 - title: "Algorithms for the Minimum Dominating Set Problem in Bounded Arboricity Graphs: Simpler, Faster, and Combinatorial"
   authors: "A. Morgan, S. Solomon, N. Wein"
   venue: "DISC 2021"
-  image: ""
+  image: "img/pubs/mds.png"
   selected: true
   links:
     - name: "PDF"
