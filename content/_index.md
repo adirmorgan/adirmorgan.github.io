@@ -9,7 +9,7 @@ menu:
 
 # Adir Morgan
 
-Hi! I'm a PhD student at the Technion, Israel.
+Hi! I'm a PhD student at the Technion, Israel, happily co-advised by [Oren Salzman](https://orensalzman.com/) and [Kiril Solovey](https://kirilsol.github.io/).
 
 I'm generally interested at applying theoretic stuff to problems at the real world.  
 As this is very broad, I have scattered along many topics. It's probably not at the best of my interest, but I'm learning to live with it.
@@ -26,5 +26,3 @@ This website containts (or at least it should) writings about selected works on 
 If you found anything particularly interesting, [let me know](mailto:samorgan@campus.technion.ac.il)!
 
 Prior to my PhD I was an algorithms R&D engineer at Samsung, [Trieye](https://trieye.tech/) and [Solidus](https://www.solidus-tech.com/). I'll try to write about each soon.
-
-Happily co-advised by [Oren Salzman](https://orensalzman.com/) and [Kiril Solovey](https://kirilsol.github.io/)!
