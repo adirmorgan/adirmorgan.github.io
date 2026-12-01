@@ -1,22 +1,22 @@
 {{ define "main" }}
-    {{/* Homepage intro content from content/_index.md */}}
-    {{ with .Content }}
-        <section class="home-intro">
-            {{ . }}
-        </section>
-    {{ end }}
-
-    {{/* Default Stack post list logic */}}
-    {{ $pages := where .Site.RegularPages "Type" "in" .Site.Params.mainSections }}
-    {{ $paginator := .Paginate $pages }}
-    
-    <h2 class="section-title">Recent Updates</h2>
-    <section class="article-list">
-        {{ range $paginator.Pages }}
-            {{ partial "article-list/default" . }}
-        {{ end }}
+<div class="home">
+    {{/* Intro text comes from content/_index.md */}}
+    <section class="home-intro">
+        {{ .Content }}
     </section>
 
-    {{ partial "pagination.html" . }}
-    {{ partial "footer/footer" . }}
+    {{/* Papers come from data/publications.yaml */}}
+    <section>
+        <h2 class="home-heading">Selected Publications</h2>
+        {{ partial "publication-list.html" (where hugo.Data.publications "selected" true) }}
+    </section>
+
+    {{ with .Params.beyond }}
+    <section>
+        <h2 class="home-heading">Beyond Research</h2>
+        <p>{{ . }}</p>
+    </section>
+    {{ end }}
+</div>
+{{ partial "footer/footer" . }}
 {{ end }}

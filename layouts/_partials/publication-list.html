@@ -1,0 +1,13 @@
+<ul class="pub-list">
+  {{ range . }}
+  <li class="pub">
+    <div class="pub-thumb">{{ with .image }}{{ with resources.Get . }}<img src="{{ .RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}" alt="" loading="lazy">{{ end }}{{ end }}</div>
+    <div>
+      <p class="pub-title">{{ .title }}</p>
+      <p class="pub-authors">{{ replace .authors "A. Morgan" "<strong>A. Morgan</strong>" | safeHTML }}</p>
+      {{ with .venue }}<p class="pub-venue">{{ . }}</p>{{ end }}
+      {{ with .links }}<p class="pub-links">{{ range . }}<a href="{{ .url }}">{{ .name }}</a>{{ end }}</p>{{ end }}
+    </div>
+  </li>
+  {{ end }}
+</ul>
