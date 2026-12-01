@@ -17,8 +17,97 @@
 }
 
 
+@font-face {
+    font-family: "Source Serif 4";
+    src: url("/fonts/source-serif-4-latin-400-normal.woff2") format("woff2");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Source Serif 4";
+    src: url("/fonts/source-serif-4-latin-400-italic.woff2") format("woff2");
+    font-weight: 400;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Source Serif 4";
+    src: url("/fonts/source-serif-4-latin-600-normal.woff2") format("woff2");
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Source Serif 4";
+    src: url("/fonts/source-serif-4-latin-600-italic.woff2") format("woff2");
+    font-weight: 600;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Source Serif 4";
+    src: url("/fonts/source-serif-4-latin-700-normal.woff2") format("woff2");
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Source Serif 4";
+    src: url("/fonts/source-serif-4-latin-700-italic.woff2") format("woff2");
+    font-weight: 700;
+    font-style: italic;
+    font-display: swap;
+}
+
+/* Journal style: white page, serif text, dark red accent */
+:root {
+    --site-ink: #1c1c1c;
+    --site-muted: #5f5f5f;
+    --site-rule: #d9d9d9;
+    --body-background: #fff;
+    --accent-color: #7a1f2b;
+    --sys-font-family: "Source Serif 4", Georgia, serif;
+    --base-font-family: "Source Serif 4", Georgia, serif;
+    --article-font-family: "Source Serif 4", Georgia, serif;
+}
+
 body {
-    background-color: #faf8f2;
+    background: #fff;
+    font-family: var(--base-font-family);
+}
+
+.site-name a,
+.article-title,
+.article-title a,
+.article-content {
+    font-family: var(--base-font-family);
+    color: var(--site-ink);
+}
+
+.site-description {
+    color: var(--site-muted);
+}
+
+.menu-social img,
+.menu-social svg {
+    filter: grayscale(1);
+    opacity: 0.75;
+}
+
+.left-sidebar .site-avatar img {
+    box-shadow: none;
+}
+
+.article-page .main-article {
+    box-shadow: none;
+    border: 1px solid var(--site-rule);
+    border-radius: 2px;
 }
 
 
@@ -26,8 +115,8 @@ body {
 .home {
     max-width: 820px;
     padding: 12px 4px;
-    color: #333;
-    font-size: 1.6rem;
+    color: var(--site-ink);
+    font-size: 1.7rem;
     line-height: 1.6;
 }
 
@@ -36,15 +125,26 @@ body {
 }
 
 .home a,
-.pub-links a {
-    font-weight: 600;
+.article-content .pub-links a {
+    color: var(--accent-color);
+    font-weight: 400;
+    text-decoration: none;
+    background: none;
+    border: 0;
+    box-shadow: none;
+}
+
+.home a:hover,
+.article-content .pub-links a:hover {
+    text-decoration: underline;
 }
 
 .home-heading {
     margin: 32px 0 16px;
     padding-bottom: 8px;
-    border-bottom: 2px solid #d8d2be;
+    border-bottom: 1px solid var(--site-rule);
     font-size: 1.9rem;
+    font-weight: 600;
 }
 
 /* Publication list (home and Publications page) */
@@ -70,7 +170,8 @@ body {
     height: 90px;
     object-fit: contain;
     background: #fff;
-    border-radius: 6px;
+    border: 1px solid var(--site-rule);
+    border-radius: 2px;
 }
 
 .pub .pub-title,
@@ -82,10 +183,11 @@ body {
 }
 
 .pub-title {
-    font-weight: 700;
+    font-weight: 600;
 }
 
 .pub-venue {
+    color: var(--site-muted);
     font-style: italic;
 }
 
@@ -111,7 +213,7 @@ body {
 
 
 .left-sidebar {
-    border-right: 1px solid rgba(0, 0, 0, 0.15);
+    border-right: 1px solid var(--site-rule);
 }
 
 
