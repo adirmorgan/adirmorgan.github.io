@@ -1,18 +1,42 @@
 # One entry per paper, newest first. Used by the home page and the Publications page.
 # "selected: true" shows a paper on the home page. Leave a link out until it exists.
+- title: "Inspection-SPARS: Task-Oriented Sparse Roadmaps for Inspection Planning"
+  authors: "A. Morgan, O. Salzman, K. Solovey"
+  venue: "arXiv preprint, 2026"
+  image: "img/pubs/inspection-spars.png"
+  selected: true
+  links:
+    - name: "PDF"
+      url: "https://arxiv.org/pdf/2609.35516"
+
+- title: "Plan First, Diffuse Later: Extrinsic Graph Guidance for Long-Horizon Diffusion Planning"
+  authors: "Y. Hassidof, A. Morgan, Y. Du, K. Solovey"
+  venue: "arXiv preprint, 2026"
+  image: "img/pubs/plan-first.png"
+  selected: true
+  links:
+    - name: "PDF"
+      url: "https://arxiv.org/pdf/2605.16863"
+    - name: "Project page"
+      url: "https://yanivhass.github.io/XDiffuser-site/"
+
 - title: "Routing and Control for Marine Oil-Spill Cleanup with a Boom-Towing Vessel Fleet"
   authors: "S. Carmeli, A. Morgan, K. Solovey"
-  venue: ""
+  venue: "arXiv preprint, 2026"
   image: "img/pubs/oil-spill.png"
   selected: true
-  links: []
+  links:
+    - name: "PDF"
+      url: "https://arxiv.org/pdf/2603.16626"
 
 - title: "Scalable Inspection Planning via Flow-Based Mixed Integer Linear Programming"
   authors: "A. Morgan, K. Solovey, O. Salzman"
-  venue: ""
+  venue: "WAFR 2026"
   image: "img/pubs/inspection-planning.png"
   selected: true
-  links: []
+  links:
+    - name: "PDF"
+      url: "https://arxiv.org/pdf/2603.16593"
 
 - title: "Algorithms for the Minimum Dominating Set Problem in Bounded Arboricity Graphs: Simpler, Faster, and Combinatorial"
   authors: "A. Morgan, S. Solomon, N. Wein"

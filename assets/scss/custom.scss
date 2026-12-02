@@ -162,12 +162,13 @@ body {
     margin-bottom: 24px;
 }
 
+.article-content .pub .pub-thumb img,
 .pub .pub-thumb img {
     display: block;
     margin: 0;
     max-width: 100%;
     width: 100%;
-    height: 90px;
+    height: 100px;
     object-fit: contain;
     background: #fff;
     border: 1px solid var(--site-rule);
