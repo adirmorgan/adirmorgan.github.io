@@ -5,10 +5,27 @@
         {{ .Content }}
     </section>
 
-    {{/* Papers come from data/publications.yaml */}}
+    {{/* The three newest papers from data/publications.yaml */}}
     <section>
-        <h2 class="home-heading">Selected Publications</h2>
-        {{ partial "publication-list.html" (where hugo.Data.publications "selected" true) }}
+        <h2 class="home-heading">Recent Publications</h2>
+        {{ partial "publication-list.html" (first 3 hugo.Data.publications) }}
+        <p class="home-more"><a href="/publications/">All publications &rarr;</a></p>
+    </section>
+
+    {{/* The three newest items from data/updates.yaml */}}
+    <section>
+        <h2 class="home-heading">Recent Projects &amp; Posts</h2>
+        <ul class="update-list">
+            {{ range first 3 (sort hugo.Data.updates "date" "desc") }}
+            <li class="update">
+                <span class="update-type">{{ .type }}</span>
+                <div>
+                    <p class="update-title">{{ if .url }}<a href="{{ .url }}">{{ .title }}</a>{{ else }}{{ .title }}{{ end }}</p>
+                    {{ with .summary }}<p class="update-summary">{{ . }}</p>{{ end }}
+                </div>
+            </li>
+            {{ end }}
+        </ul>
     </section>
 
     {{ with .Params.beyond }}

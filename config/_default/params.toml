@@ -19,7 +19,7 @@ SortBy              = "default"
 
 [sidebar]
     # emoji    = "🍥"
-    subtitle = "PhD student, Technion"
+    subtitle = "PhD student, EE & CS, Technion"
     avatar   = "img/profile4.jpg"
 
 [article]
