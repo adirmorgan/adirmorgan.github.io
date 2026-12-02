@@ -196,10 +196,54 @@ body {
     margin-right: 14px;
 }
 
+.home-more {
+    margin: -8px 0 0;
+}
+
+/* Recent projects and posts */
+.update-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.update {
+    display: grid;
+    grid-template-columns: 80px minmax(0, 1fr);
+    gap: 20px;
+    margin-bottom: 16px;
+}
+
+.update .update-title,
+.update .update-summary {
+    margin: 0 0 2px;
+    line-height: 1.4;
+}
+
+.update-title {
+    font-weight: 600;
+}
+
+.update-summary {
+    color: var(--site-muted);
+}
+
+.update-type {
+    color: var(--site-muted);
+    font-size: 1.4rem;
+    font-variant: small-caps;
+    letter-spacing: 0.05em;
+}
+
 @media (max-width: 640px) {
     .pub {
         grid-template-columns: 1fr;
         gap: 8px;
+    }
+
+    .update {
+        grid-template-columns: 1fr;
+        gap: 2px;
     }
 
     .pub-thumb:empty {

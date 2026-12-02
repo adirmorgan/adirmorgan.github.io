@@ -1,0 +1,23 @@
+# Projects and posts for the home page ("Recent Projects & Posts").
+# The home page shows the 3 newest by date. The date is used only for sorting and is not displayed.
+# type: Project or Post. Add "url" once the page exists; without it the title is plain text.
+# The entries below are placeholders: replace them with real ones.
+- type: "Project"
+  date: 2026-12-02
+  title: "Project title (placeholder)"
+  summary: "One or two sentences about the project."
+
+- type: "Post"
+  date: 2026-12-01
+  title: "Post title (placeholder)"
+  summary: "One or two sentences about the post."
+
+- type: "Project"
+  date: 2026-11-30
+  title: "Another project (placeholder)"
+  summary: "One or two sentences about the project."
+
+- type: "Post"
+  date: 2026-11-29
+  title: "Another post (placeholder)"
+  summary: "One or two sentences about the post."

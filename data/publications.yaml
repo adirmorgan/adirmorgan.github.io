@@ -1,10 +1,9 @@
 # One entry per paper, newest first. Used by the home page and the Publications page.
-# "selected: true" shows a paper on the home page. Leave a link out until it exists.
+# The home page shows the first three, so keep the newest paper first. Leave a link out until it exists.
 - title: "Inspection-SPARS: Task-Oriented Sparse Roadmaps for Inspection Planning"
   authors: "A. Morgan, O. Salzman, K. Solovey"
   venue: "arXiv preprint, 2026"
   image: "img/pubs/inspection-spars.png"
-  selected: true
   links:
     - name: "PDF"
       url: "https://arxiv.org/pdf/2609.35516"
@@ -13,7 +12,6 @@
   authors: "Y. Hassidof, A. Morgan, Y. Du, K. Solovey"
   venue: "arXiv preprint, 2026"
   image: "img/pubs/plan-first.png"
-  selected: true
   links:
     - name: "PDF"
       url: "https://arxiv.org/pdf/2605.16863"
@@ -24,7 +22,6 @@
   authors: "S. Carmeli, A. Morgan, K. Solovey"
   venue: "arXiv preprint, 2026"
   image: "img/pubs/oil-spill.png"
-  selected: true
   links:
     - name: "PDF"
       url: "https://arxiv.org/pdf/2603.16626"
@@ -33,7 +30,6 @@
   authors: "A. Morgan, K. Solovey, O. Salzman"
   venue: "WAFR 2026"
   image: "img/pubs/inspection-planning.png"
-  selected: true
   links:
     - name: "PDF"
       url: "https://arxiv.org/pdf/2603.16593"
@@ -42,7 +38,6 @@
   authors: "A. Morgan, S. Solomon, N. Wein"
   venue: "DISC 2021"
   image: "img/pubs/mds.png"
-  selected: true
   links:
     - name: "PDF"
       url: "https://arxiv.org/pdf/2102.10077"
