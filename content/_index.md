@@ -5,6 +5,8 @@ menu:
         weight: 1
         params:
             icon: home
+# Set to true to show "Recent Projects & Posts" (items come from data/updates.yaml)
+show_updates: false
 beyond: "I love traveling, cooking, and studying anything scientific and not-scientific. I also like teaching, but I try to keep this unhealthy habit to a minimum."
 ---
 
