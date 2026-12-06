@@ -5,7 +5,7 @@ menu:
         weight: 1
         params:
             icon: home
-beyond: "I love traveling, cooking, and studying non-productive topics. I also like teaching, but I try to keep this unhealthy hobby to a minimum."
+beyond: "I love traveling, cooking, and studying anything scientific and not-scientific. I also like teaching, but I try to keep this unhealthy habit to a minimum."
 ---
 
 I'm a PhD student in Electrical Engineering and Computer Science at the Technion, Israel, happily co-advised by [Oren Salzman](https://orensalzman.com/) and [Kiril Solovey](https://kirilsol.github.io/).
