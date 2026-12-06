@@ -33,6 +33,8 @@
   links:
     - name: "PDF"
       url: "https://arxiv.org/pdf/2603.16593"
+    - name: "Code"
+      url: "https://github.com/MRSTechnion/ScalableInspectionPlanning"
 
 - title: "Algorithms for the Minimum Dominating Set Problem in Bounded Arboricity Graphs: Simpler, Faster, and Combinatorial"
   authors: "A. Morgan, S. Solomon, N. Wein"
