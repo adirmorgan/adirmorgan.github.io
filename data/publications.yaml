@@ -17,6 +17,8 @@
       url: "https://arxiv.org/pdf/2605.16863"
     - name: "Project page"
       url: "https://yanivhass.github.io/XDiffuser-site/"
+    - name: "Code"
+      url: "https://github.com/Yanivhass/XDiffuser"
 
 - title: "Routing and Control for Marine Oil-Spill Cleanup with a Boom-Towing Vessel Fleet"
   authors: "S. Carmeli, A. Morgan, K. Solovey"
