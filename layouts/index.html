@@ -12,7 +12,8 @@
         <p class="home-more"><a href="/publications/">All publications &rarr;</a></p>
     </section>
 
-    {{/* The three newest items from data/updates.yaml */}}
+    {{/* The three newest items from data/updates.yaml. Hidden until show_updates is true in content/_index.md */}}
+    {{ if .Params.show_updates }}
     <section>
         <h2 class="home-heading">Recent Projects &amp; Posts</h2>
         <ul class="update-list">
@@ -27,6 +28,7 @@
             {{ end }}
         </ul>
     </section>
+    {{ end }}
 
     {{ with .Params.beyond }}
     <section>
