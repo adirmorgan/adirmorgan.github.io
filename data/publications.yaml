@@ -9,6 +9,8 @@
       url: "https://arxiv.org/pdf/2603.16593"
     - name: "Code"
       url: "https://github.com/MRSTechnion/ScalableInspectionPlanning"
+    - name: "Project page"
+      url: "/publications/scalable-inspection-planning/"
 
 - title: "Inspection-SPARS: Task-Oriented Sparse Roadmaps for Inspection Planning"
   authors: "A. Morgan, O. Salzman, K. Solovey"
