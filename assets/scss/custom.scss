@@ -192,6 +192,40 @@ body {
     font-style: italic;
 }
 
+/* Entries with a project page: red title, red thumbnail border */
+.pub-note {
+    margin: -4px 0 14px;
+    font-size: 1.4rem;
+    color: var(--site-muted);
+}
+
+.article-content .pub.pub-has-page .pub-thumb img,
+.pub.pub-has-page .pub-thumb img {
+    border-color: var(--accent-color);
+}
+
+.article-content .pub .pub-title a,
+.pub .pub-title a {
+    color: var(--accent-color);
+    font-weight: 600;
+    text-decoration: none;
+    background: none;
+    border: 0;
+    box-shadow: none;
+}
+
+.pub .pub-title a:hover {
+    text-decoration: underline;
+}
+
+.pub-has-page .pub-thumb a {
+    display: block;
+}
+
+.pub-has-page:hover .pub-thumb img {
+    box-shadow: 0 0 0 2px rgba(122, 31, 43, 0.25);
+}
+
 .pub-links a {
     margin-right: 14px;
 }
