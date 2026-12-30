@@ -1,16 +1,16 @@
 # One entry per paper. Used by the home page and the Publications page.
 # The home page ("Selected Publications") shows the first three entries, so put the ones to feature on top. Leave a link out until it exists.
+# Optional `page:` makes the title and thumbnail a link (red title) to the paper's project page.
 - title: "Scalable Inspection Planning via Flow-Based Mixed Integer Linear Programming"
   authors: "A. Morgan, K. Solovey, O. Salzman"
   venue: "WAFR 2026"
   image: "img/pubs/inspection-planning.gif"
+  page: "/publications/scalable-inspection-planning/"
   links:
     - name: "PDF"
       url: "https://arxiv.org/pdf/2603.16593"
     - name: "Code"
       url: "https://github.com/MRSTechnion/ScalableInspectionPlanning"
-    - name: "Project page"
-      url: "/publications/scalable-inspection-planning/"
 
 - title: "Inspection-SPARS: Task-Oriented Sparse Roadmaps for Inspection Planning"
   authors: "A. Morgan, O. Salzman, K. Solovey"
@@ -24,11 +24,10 @@
   authors: "Y. Hassidof, A. Morgan, Y. Du, K. Solovey"
   venue: "arXiv preprint, 2026"
   image: "img/pubs/plan-first.png"
+  page: "https://yanivhass.github.io/XDiffuser-site/"
   links:
     - name: "PDF"
       url: "https://arxiv.org/pdf/2605.16863"
-    - name: "Project page"
-      url: "https://yanivhass.github.io/XDiffuser-site/"
     - name: "Code"
       url: "https://github.com/Yanivhass/XDiffuser"
 
