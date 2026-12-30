@@ -100,6 +100,13 @@ body {
     opacity: 0.75;
 }
 
+/* LinkedIn and Scholar keep their brand colours */
+.menu-social a[title="LinkedIn"] svg,
+.menu-social a[title="Scholar"] svg {
+    filter: none;
+    opacity: 1;
+}
+
 .left-sidebar .site-avatar img {
     box-shadow: none;
 }
