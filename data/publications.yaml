@@ -1,5 +1,15 @@
-# One entry per paper, newest first. Used by the home page and the Publications page.
-# The home page shows the first three, so keep the newest paper first. Leave a link out until it exists.
+# One entry per paper. Used by the home page and the Publications page.
+# The home page ("Selected Publications") shows the first three entries, so put the ones to feature on top. Leave a link out until it exists.
+- title: "Scalable Inspection Planning via Flow-Based Mixed Integer Linear Programming"
+  authors: "A. Morgan, K. Solovey, O. Salzman"
+  venue: "WAFR 2026"
+  image: "img/pubs/inspection-planning.gif"
+  links:
+    - name: "PDF"
+      url: "https://arxiv.org/pdf/2603.16593"
+    - name: "Code"
+      url: "https://github.com/MRSTechnion/ScalableInspectionPlanning"
+
 - title: "Inspection-SPARS: Task-Oriented Sparse Roadmaps for Inspection Planning"
   authors: "A. Morgan, O. Salzman, K. Solovey"
   venue: "arXiv preprint, 2026"
@@ -27,16 +37,6 @@
   links:
     - name: "PDF"
       url: "https://arxiv.org/pdf/2603.16626"
-
-- title: "Scalable Inspection Planning via Flow-Based Mixed Integer Linear Programming"
-  authors: "A. Morgan, K. Solovey, O. Salzman"
-  venue: "WAFR 2026"
-  image: "img/pubs/inspection-planning.png"
-  links:
-    - name: "PDF"
-      url: "https://arxiv.org/pdf/2603.16593"
-    - name: "Code"
-      url: "https://github.com/MRSTechnion/ScalableInspectionPlanning"
 
 - title: "Algorithms for the Minimum Dominating Set Problem in Bounded Arboricity Graphs: Simpler, Faster, and Combinatorial"
   authors: "A. Morgan, S. Solomon, N. Wein"
