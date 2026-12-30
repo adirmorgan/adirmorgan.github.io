@@ -7,7 +7,7 @@ menu:
             icon: home
 # Set to true to show "Recent Projects & Posts" (items come from data/updates.yaml)
 show_updates: false
-beyond: "I love traveling, cooking, and studying anything scientific and not-scientific. I also like teaching, though I try to enjoy this hobby in moderation."
+beyond: "I love traveling, cooking, and studying anything scientific and not-scientific. I also like teaching, but I try to keep this unhealthy hobby to a minimum."
 ---
 
 I'm a PhD student in Electrical Engineering and Computer Science at the Technion, Israel, happily co-advised by [Oren Salzman](https://orensalzman.com/) and [Kiril Solovey](https://kirilsol.github.io/).
