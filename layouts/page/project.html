@@ -1,0 +1,46 @@
+{{ define "left-sidebar" }}{{/* project pages use their own top bar */}}<!-- no sidebar -->{{ end }}
+{{ define "body-class" }}project-page{{ end }}
+
+{{ define "main" }}
+<div class="project">
+    <header class="project-bar">
+        <a class="project-brand" href="{{ .Site.Home.RelPermalink }}">{{ .Site.Title }}</a>
+        <nav>
+            {{ range .Site.Menus.main }}
+            <a href="{{ .URL }}"{{ if eq .URL "/publications/" }} class="active"{{ end }}>{{ .Name }}</a>
+            {{ end }}
+        </nav>
+    </header>
+
+    <section class="project-hero">
+        {{ with .Params.venue }}<p class="project-kicker">{{ . }}</p>{{ end }}
+        <h1>{{ .Title }}</h1>
+        <p class="project-authors">
+            {{- range $i, $a := .Params.authors }}{{ if $i }}, {{ end }}<a href="{{ $a.url }}">{{ $a.name }}</a>{{ end -}}
+        </p>
+        {{ with .Params.affiliation }}<p class="project-affil">{{ . }}</p>{{ end }}
+        {{ with .Params.links }}
+        <p class="project-buttons">{{ range . }}<a class="project-btn" href="{{ .url }}">{{ .name }}</a>{{ end }}</p>
+        {{ end }}
+    </section>
+
+    {{ with .Params.teaser }}
+    {{ $img := $.Resources.Get .src }}
+    {{ with $img }}
+    <section class="project-teaser">
+        <img src="{{ .RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}" alt="{{ $.Params.teaser.alt }}">
+        {{ with $.Params.teaser.caption }}<p>{{ . | markdownify }}</p>{{ end }}
+    </section>
+    {{ end }}
+    {{ end }}
+
+    <div class="project-body">
+        {{ .Content }}
+    </div>
+
+    <footer class="project-foot">
+        <span>&copy; {{ now.Year }} {{ .Site.Title }}</span>
+        <a href="/publications/">&larr; All publications</a>
+    </footer>
+</div>
+{{ end }}

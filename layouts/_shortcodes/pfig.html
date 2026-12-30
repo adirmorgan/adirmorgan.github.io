@@ -1,0 +1,7 @@
+{{- $name := .Get "src" -}}
+{{- $img := .Page.Resources.Get $name -}}
+{{- if not $img }}{{ errorf "pfig: image %q not found next to %s" $name .Page.File.Path }}{{ end -}}
+<figure class="pfig">
+    <img src="{{ $img.RelPermalink }}" width="{{ $img.Width }}" height="{{ $img.Height }}" alt="{{ .Get "alt" }}" loading="lazy">
+    {{ with .Get "caption" }}<figcaption>{{ . | markdownify }}</figcaption>{{ end }}
+</figure>
